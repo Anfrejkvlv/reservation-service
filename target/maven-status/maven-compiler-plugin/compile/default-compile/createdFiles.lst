@@ -1,0 +1,7 @@
+td\emma\reservationservice\error\BadReqeustException.class
+td\emma\reservationservice\error\NotFoundException.class
+td\emma\reservationservice\data\ReservationRepository.class
+td\emma\reservationservice\data\ReservationEntity.class
+td\emma\reservationservice\api\ReservationController.class
+td\emma\reservationservice\api\Reservation.class
+td\emma\reservationservice\ReservationServiceApplication.class
